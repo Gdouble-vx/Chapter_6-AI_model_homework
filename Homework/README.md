@@ -1,3 +1,4 @@
+<img width="1920" height="1080" alt="Screenshot 2026-12-18 043903" src="https://github.com/user-attachments/assets/3a038682-1595-49ad-ab6c-05077e25d4e8" />
 "# Chapter_6-AI_model_homework" 
 # การพัฒนาโปรแกรมฝั่งลูกข่ายร่วมกับ AI Model (Chapter 6)
 
